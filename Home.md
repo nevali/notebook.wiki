@@ -2,27 +2,27 @@
 
 ### Operating systems
 
-* [Talisker](Talisker.md)
-* [Flow](Flow.md)
-* [Odin](Odin.md)
-* [UX](UX.md)
+* [Talisker](Talisker)
+* [Flow](Flow)
+* [Odin](Odin)
+* [UX](UX)
 
 ### Games
 
-* [Jyuzau](Jyuzau.md)
-* [Monsters!](Monsters.md)
+* [Jyuzau](Jyuzau)
+* [Monsters!](Monsters)
 
 ### Knowledge graphs
 
-* [Acropolis](Acropolis.md)
-* [Hyperscape](Hyperscape.md)
+* [Acropolis](Acropolis)
+* [Hyperscape](Hyperscape)
 
 ### Decentralised services
 
-* [CryptoDNS](CryptoDNS.md)
-* [Metas](Metas.md)
-* [Ceiba](Ceiba.md)
-* [Grid](Grid.md)
+* [CryptoDNS](CryptoDNS)
+* [Metas](Metas)
+* [Ceiba](Ceiba)
+* [Grid](Grid)
 
 ### Web+apps
 
