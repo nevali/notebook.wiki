@@ -1,17 +1,3 @@
-# Notebook
-
-* [Projects](#projects)
-  * [Operating systems](#operating-systems)
-  * [Games](#games)
-  * [Knowledge graphs](#knowledge-graphs)
-  * [Decentralised services](#decentralised-services)
-  * [Web+apps](#webapps)
-  * [Low-level tooling](#low-level-tooling)
-* [Bookmarks](#bookmarks)
-  * [Software & services](#software--services)
-  * [Papers & articles](#papers--articles)
-  * [Books](#books)
-
 ## Projects
 
 ### Operating systems
