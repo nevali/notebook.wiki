@@ -8,6 +8,7 @@
 * [gPRC](https://grpc.io/docs/) - Google's lightweight RPC system
 * [Protocol Buffers](https://developers.google.com/protocol-buffers/) - Google's network-transparent encoding system
 * [pandoc](https://github.com/jgm/pandoc) — Convert between multiple documentation formats (releases include ready-installable binaries for most platforms)
+* [`github_release.rb`](https://gist.github.com/valeriomazzeo/5491aee76f758f7352e2e6611ce87ec1) — Creates or update a GitHub release for the given tag name
 
 ## Papers & articles
 
