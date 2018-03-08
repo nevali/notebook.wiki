@@ -1,5 +1,3 @@
-# Ceiba
-
 https://github.com/projectceiba/
 
 * Distributed & decentralised social network

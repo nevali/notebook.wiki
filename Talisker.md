@@ -1,5 +1,3 @@
-# Talisker
-
 https://github.com/TaliskerPlatform
 
 Scalable, portable, lightweight operating system.

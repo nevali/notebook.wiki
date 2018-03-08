@@ -1,5 +1,3 @@
-# Jyuzau
-
 https://github.com/twistedflick/jyuzau
 
 3D, open world, space exploration FPS with RPG bits.

@@ -1,5 +1,3 @@
-# Odin
-
 The [Talisker](https://github.com/TaliskerPlatform/) [nanokernel](https://en.wikipedia.org/wiki/Microkernel#Nanokernel).
 
 ## Introduction

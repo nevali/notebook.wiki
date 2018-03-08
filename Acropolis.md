@@ -1,5 +1,3 @@
-# Acropolis
-
 * https://github.com/bbcarchdev/acropolis
 
 # Introduction

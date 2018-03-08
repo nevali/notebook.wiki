@@ -1,5 +1,3 @@
-# atomic.js
-
 Site-specific browser module built on Electron
 
 * "Standard" Chrome-like skin

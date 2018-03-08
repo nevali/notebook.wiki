@@ -1,5 +1,3 @@
-# Session
-
 * Process manager, can be used privileged or unprivileged.
 * Sessions are restarted automatically when needed, including on reboot.
 * Processes are run under [`screen`](https://www.gnu.org/software/screen/manual/screen.html), so sessions can be attached-to at any time

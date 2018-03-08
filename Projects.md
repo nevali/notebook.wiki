@@ -9,6 +9,7 @@
 
 * [Jyuzau](Jyuzau)
 * [Monsters!](Monsters)
+* [Ding!](Ding)
 
 ## Knowledge graphs
 
@@ -28,4 +29,4 @@
   
 ## Low-level tooling
   
-* [Session](Session.md)
+* [Session](Session)

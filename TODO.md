@@ -1,5 +1,3 @@
-# To-do list
-
 ## 2018-02-05
 
 - [ ] Meter readings

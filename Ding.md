@@ -1,5 +1,3 @@
-# Ding!
-
 1. Simple scene loader
   * [x] XML-based scene format, specifies primitive (including lights) locations and scales only
   * [x] Just parses and outputs

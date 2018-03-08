@@ -1,5 +1,3 @@
-# Hyperscape
-
 Linked Data browser
 
 * Built on Electron?

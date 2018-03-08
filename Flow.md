@@ -1,5 +1,3 @@
-# Flow
-
 https://github.com/nevali/flow
 
 * Strict superset of C (plain C code can be passed straight through)

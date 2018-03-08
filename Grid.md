@@ -1,5 +1,3 @@
-# Grid
-
 Distributed knowledge database
 
 * Federated search across *public* [DAT](https://datproject.org)-serving nodes
