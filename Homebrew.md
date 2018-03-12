@@ -28,7 +28,7 @@ Currently, this is managed via [Puppet](https://puppet.com) on my Macs, but it r
 
 ## Caveats
 
-Installing somewhere than `/usr/local` is not recommended by Homebrew. My use-cases mean I've yet to run into any. 
+Installing somewhere than `/usr/local` is not recommended by Homebrew. My use-cases mean I've yet to run into any issues. 
 
 I will tend to install upstream native packages in preference to Homebrew builds where available (e.g., Puppet, `pandoc`, Node, Python, etc.)
 
