@@ -19,7 +19,7 @@
 
 ## How I use Homebrew
 
-* I keep Homebrew in `/opt/brew`, which is in my `$PATH`.
+* I keep Homebrew in `/opt/brew`; `/opt/brew/bin` is in my `$PATH`.
 * `/opt/brew` is owned by a `_homebrew` user, which is a non-privileged system account (its home directory is `/var/lib/homebrew`, and ensures a `~/Library` tree can be written-to independently of the installation prefix or ultimately-invoking user)
 * I have a `sudoers` file which allows execution of `/opt/brew/bin/brew` as `_homebrew` by certain users (i.e., `sudo -u _homebrew -H /opt/brew/bin/brew ...`
 * I have a wrapper script, `/usr/local/bin/brew`, which appears in my `$PATH` before `/opt/brew/bin`, and which simply executes the `sudo` command above, passing it any supplied command-line arguments
