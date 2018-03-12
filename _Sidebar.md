@@ -9,3 +9,4 @@
   * [Software & services](Bookmarks#software--services)
   * [Papers & articles](Bookmarks#papers--articles)
   * [Books](Bookmarks#books)
+* [Notes on third-party software](Third-party-software)
