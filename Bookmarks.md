@@ -9,6 +9,8 @@
 * [Protocol Buffers](https://developers.google.com/protocol-buffers/) - Google's network-transparent encoding system
 * [pandoc](https://github.com/jgm/pandoc) — Convert between multiple documentation formats (releases include ready-installable binaries for most platforms)
 * [`github_release.rb`](https://gist.github.com/valeriomazzeo/5491aee76f758f7352e2e6611ce87ec1) — Creates or update a GitHub release for the given tag name
+* [Pharo](https://pharo.org) — A Smalltalk derivative.
+* [Zenodo](https://zenodo.org) - DOIs for open source
 
 ## Papers & articles
 
@@ -24,6 +26,10 @@
 10. Koncewicz, R.: [A Layman’s Guide To Projection in Videogames](http://www.significant-bits.com/a-laymans-guide-to-projection-in-videogames/) (2009). In: [Significant Bits](http://www.significant-bits.com).
 11. [Green finance for dirty ships](https://www.economist.com/news/finance-and-economics/21718519-new-ways-foot-hefty-bill-making-old-ships-less-polluting-green-finance) (2017). In [The Economist](https://www.economist.com).
 12. Norton, Q.: [Anonymous 101: Introduction to the Lulz](https://www.wired.com/2011/11/anonymous-101/) (2011). In [Wired](https://www.wired.com/)
+13. Ford, P.: [Bitcoin is Ridiculous. Blockchain is Dangerous](https://www.bloomberg.com/news/features/2018-03-09/bitcoin-is-ridiculous-blockchain-is-dangerous-paul-ford) (2018). In [Bloomberg Businessweek](https://www.bloomberg.com/businessweek).
+14. Denicola, D.: [Auto-deploying built products to gh-pages with Travis](https://gist.github.com/domenic/ec8b0fc8ab45f39403dd) (2015). ([travis add-encrypted-file] will do this for you nowadays, but it's useful to understand what it does).
+15. Hertzfeld, A.: [Busy Being Born](https://www.folklore.org/StoryView.py?project=Macintosh&story=Busy_Being_Born.txt&sortOrder=S&showcomments=1) (_undated_). In [Folklore](https://www.folklore.org/).
+16. [The Dynabook of Alan Kay](http://history-computer.com/ModernComputer/Personal/Dynabook.html) (_undated_). In [History of Computers](http://history-computer.com/index.html).
 
 ## Books
 
