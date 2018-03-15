@@ -19,13 +19,9 @@ she's off. you can tell.
 
 she's got that "I don't have to work on Friday" look about her.
 
-smug
-as
-fuck
+smug<br>as<br>fuck
 
-that's not Thursday.
-that's just Friday come early.
-doesn't count.
+that's not Thursday.<br>that's just Friday come early.<br>doesn't count.
 
 Thursday
 
@@ -39,8 +35,7 @@ but it's not weekend busy.
 
 the misfits are out.
 
-the students, the artists,
-the ones that got away.
+the students, the artists,<br>the ones that got away.
 
 "my round, what you having?"
 
@@ -58,5 +53,4 @@ nobody wants to watch a Thursday become a Friday
 
 at 1, 2, 3am, we feel invincible
 
-we are forever
-a Thursday.
+we are forever<br>a Thursday.
