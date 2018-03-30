@@ -12,6 +12,7 @@ When using a keyring as a container for one's _own_ keys (and so includes privat
 -----BEGIN KEYRING-----
 Name: Mo McRoberts
 URI: https://neva.li/#id
+Keyring-URL: https://neva.li/me/keyring
 Generator: keyring-0.0.1
 Key-Fingerprint-SHA256: KS59FikNG+8rVSWda3eOJWgnTO9vinOxBI6Tu7apBpI
 
@@ -36,7 +37,7 @@ Key-Type: ECDSA
 
 aaaabbbbccc...
 
----
+--
 Format: x509
 Subject:
 Issuer:
@@ -44,8 +45,14 @@ Serial:
 
 aaaabbbbccc...
 
----
+--
 Format: openpgp
+aaaabbbbccc...
+
+--
+Format: crl
+URL: https://neva.li/me/crl
+
 aaaabbbbccc...
 
 -----END KEYRING-----
@@ -55,3 +62,4 @@ aaaabbbbccc...
 2. plain public or private key material (form?); validity: key fingerprints must match root `Key-Fingerprint-xxx` *or* be the subject of a key delegation 
 2. key delegation: pubkey + signature (generated from root identity)
 3. a certificate
+4. a CRL (and a URL for updating it)
