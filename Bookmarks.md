@@ -55,6 +55,7 @@
 31. ["Giedré"](https://www.boredpanda.com/author/battered-salt/): [Girl Does Not Realize She’s Sitting Next To The Guy Whose Music She’s Listening To, And It Escalates Hilariously](https://www.boredpanda.com/meeting-music-fan-plane-dotan/) (2017). In [boredpanda](https://www.boredpanda.com).
 32. Southall, N.: [Neville Southall tackles… Homophobia and trans rights](http://www.huckmagazine.com/perspectives/opinion-perspectives/neville-southall-lgbt/) (2018). In [Huck Magazine](http://www.huckmagazine.com/perspectives/opinion-perspectives/).
 33. Blake, J.: [Chvrches save female rock school after loss of funding](http://www.bbc.co.uk/news/newsbeat-43701310) (2018). In [BBC Newsbeat](http://www.bbc.co.uk/news/newsbeat).
+33. Sculley, D. et al.: [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf) (2014).
 
 ## Books
 
