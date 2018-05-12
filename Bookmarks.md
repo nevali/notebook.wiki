@@ -1,23 +1,30 @@
 ## Software & services
 
 * [TimescaleDB](http://www.timescale.com) — Postgres-derived time-series RDBMS
-* [pkgconf](https://github.com/pkgconf/pkgconf) - pkg-config clone/superset (MIT-licensed)
-* [Yabasic](http://www.yabasic.de) - Yet another Basic
-* [Berkeley Logo](http://people.eecs.berkeley.edu/~bh/logo.html) - Old and buggy but salvageable as a cross-platform app?
-* [nativeifer](https://github.com/jiahaog/nativefier) - SSB generator
-* [gPRC](https://grpc.io/docs/) - Google's lightweight RPC system
-* [Protocol Buffers](https://developers.google.com/protocol-buffers/) - Google's network-transparent encoding system
+* [pkgconf](https://github.com/pkgconf/pkgconf) — pkg-config clone/superset (MIT-licensed)
+* [Yabasic](http://www.yabasic.de) — Yet another Basic
+* [Berkeley Logo](http://people.eecs.berkeley.edu/~bh/logo.html) — Old and buggy but salvageable as a cross-platform app?
+* [nativeifer](https://github.com/jiahaog/nativefier) — SSB generator
+* [gPRC](https://grpc.io/docs/) — Google's lightweight RPC system
+* [Protocol Buffers](https://developers.google.com/protocol-buffers/) — Google's network-transparent encoding system
 * [pandoc](https://github.com/jgm/pandoc) — Convert between multiple documentation formats (releases include ready-installable binaries for most platforms)
 * [`github_release.rb`](https://gist.github.com/valeriomazzeo/5491aee76f758f7352e2e6611ce87ec1) — Creates or update a GitHub release for the given tag name
 * [Pharo](https://pharo.org) — A Smalltalk derivative.
-* [Zenodo](https://zenodo.org) - DOIs for open source
+* [Zenodo](https://zenodo.org) — DOIs for open source
 * [macDown](http://macdown.uranusjr.com) — MIT-licensed MarkDown editor for the Mac with live preview
-* [Leanote](https://github.com/leanote/leanote) - open source _Evernote_-on-steroids
-* [Redash](https://redash.io) - open source data visualisation and BI dashboard (available as a service)
-* [Metabase](https://www.metabase.com) - open source data visualisation and BI dashboard
-* [Airpal](http://airbnb.io/projects/airpal/) - AirBnb’s open source web UI for Facebook’s [PrestoDB](https://prestodb.io)
-* [Apache Superset](https://github.com/apache/incubator-superset) - Complex BI dashboard [from AirBnb](http://airbnb.io/projects/data/)
-
+* [Leanote](https://github.com/leanote/leanote) — open source _Evernote_-on-steroids
+* [Redash](https://redash.io) — open source data visualisation and BI dashboard (available as a service)
+* [Metabase](https://www.metabase.com) — open source data visualisation and BI dashboard
+* [Airpal](http://airbnb.io/projects/airpal/) — AirBnb’s open source web UI for Facebook’s [PrestoDB](https://prestodb.io)
+* [Apache Superset](https://github.com/apache/incubator-superset) — Complex BI dashboard [from AirBnb](http://airbnb.io/projects/data/)
+* https://github.com/Meta-Paleo/OpenPaleo
+* [ViolaWWW](http://viola.org) — circa 1993, the second graphical web browser.
+* [MariaDB Docker image](https://hub.docker.com/_/mariadb/)
+* [MaaS: Metal as a Service](https://maas.io)
+* [Bazel](https://docs.bazel.build/versions/master/bazel-overview.html) — Yet another half-baked build system that solves some problems while exacerbating others.
+* [Rocket](https://matthewpalmer.net/rocket/) — Slack-style Emoji in other Mac apps.
+* [Vanilla](http://vanilla.wolves.fm/r/SkwhrwNRz) — Move macOS menu bar icons into a collapsible section; from the same author as Rocket.
+* [Astronomer’s managed Airflow platform](https://www.astronomer.io/airflow/) — A managed version of [Apache Airflow](https://airflow.apache.org).
 
 ## Papers & articles
 
@@ -56,8 +63,41 @@
 32. Southall, N.: [Neville Southall tackles… Homophobia and trans rights](http://www.huckmagazine.com/perspectives/opinion-perspectives/neville-southall-lgbt/) (2018). In [Huck Magazine](http://www.huckmagazine.com/perspectives/opinion-perspectives/).
 33. Blake, J.: [Chvrches save female rock school after loss of funding](http://www.bbc.co.uk/news/newsbeat-43701310) (2018). In [BBC Newsbeat](http://www.bbc.co.uk/news/newsbeat).
 33. Sculley, D. et al.: [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf) (2014).
+34. Miller, P.: [Dundee throws its weight behind Glasgow's bid for the new Channel 4 headquarters](http://www.heraldscotland.com/news/homenews/16190723.Dundee_throws_its_weight_behind_Glasgow__39_s_bid_for_the_new_Channel_4_headquarters/) (2018). In [the Herald](http://www.heraldscotland.com/).
+35. _Various_: [Top writers choose their perfect crime](https://www.theguardian.com/books/2018/apr/28/top-writers-choose-their-perfect) (2018). In [the Guardian](https://www.theguardian.com/uk).
+37. Hall, J.: [https://www.indy100.com/article/bbc-shared-powerful-film-homophobia-catholic-church-donalda-mackinnon-bishop-john-keenan-8325201](The BBC shared a powerful film about homophobia and the Catholic Church is furious) (2018). In [Indy100](https://www.indy100.com/discover).
+38. Taylor, D.: [Judge condemns Amber Rudd for ignoring orders to release torture victim](https://www.theguardian.com/uk-news/2017/aug/23/judge-amber-rudd-orders-torture-victim-asylum-seeker-detention) (2018). In [the Guardian](https://www.theguardian.com/uk).
+39. Phillips, T.: [Harry Potter: Hogwarts Mystery forces you to pay - or wait - to save a kid from being strangled](https://www.eurogamer.net/articles/2018-04-27-harry-potter-hogwarts-mystery-is-ruined-by-its-in-game-payments) (2018). In [Eurogamer.net](https://www.eurogamer.net).
+40. Atwood, J.: [An Inferno on the Head of a Pin](https://blog.codinghorror.com/an-inferno-on-the-head-of-a-pin/) (2017). In [Coding Horror](https://blog.codinghorror.com).
+41. Heaton, J.: [Getting PAM to authenticate against MySQL](https://support.asperasoft.com/hc/en-us/articles/216127348-Getting-PAM-to-authenticate-against-MySQL) (2016). In [Aspera Support](https://support.asperasoft.com/hc/en-us).
+42. Patil, R.: [Manually generate a password for /etc/shadow](https://unix.stackexchange.com/a/81248) (2013). In [Unix & Linux StackExchange](https://unix.stackexchange.com).
+43. Shotts Jr., W. E.: [tput](http://linuxcommand.org/lc3_adv_tput.php). In [LinuxCommand.org](http://linuxcommand.org/index.php). 
+44. http://ptspts.blogspot.co.uk/2010/06/how-to-use-ssh-agent-programmatically.html (2010). In [pts.blog](http://ptspts.blogspot.co.uk/).
+45. Ruten, J: [Entering raw mode](https://viewsourcecode.org/snaptoken/kilo/02.enteringRawMode.html) (2017). In [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/).
+46. Monti, E: [Setting a file descriptor to blocking or non-blocking](http://code.activestate.com/recipes/577384-setting-a-file-descriptor-to-blocking-or-non-block/) (2010). In [ActiveState Code: Recipes](http://code.activestate.com/recipes/).
+47. Whaley, M: [Mom of Native American boys questioned by police during CSU tour says incident breaks her heart](https://www.denverpost.com/2018/05/03/colorado-state-university-native-americans-mom/) (2018). In [the Denver Post](https://www.denverpost.com).
+48. Vargas, R. E.: [Guns alone don't kill people, patriarchy kills people](https://edition.cnn.com/2018/05/01/opinions/patriarchy-kills-people-opinion-vargas/index.html) (2018). In [CNN International Edition](https://edition.cnn.com).
+49. Ferguson, A.: [Paddy Jackson, Stuart Olding to pay BBC £20,000 in legal costs](https://www.irishtimes.com/news/crime-and-law/paddy-jackson-stuart-olding-to-pay-bbc-20-000-in-legal-costs-1.3481357) (2018). In [the Irish Times](https://www.irishtimes.com/).
+50. Young, T.: [Here’s what every incel needs: a sex robot](https://www.spectator.co.uk/2018/05/heres-what-every-incel-needs-a-sex-robot/) (2018). In [the Spectator](https://www.spectator.co.uk/).<br><em>Reminder that linking is not endorsement, particularly in this case.</em>
+51. Donouhue, B.: [Three-day no-meeting schedule for engineers](https://medium.com/@Pinterest_Engineering/three-day-no-meeting-schedule-for-engineers-fca9f857a567) (2018). In [Pinterest Engineering](https://medium.com/@Pinterest_Engineering).
+54. Blake, A.: [It sure sounds like other women may have gotten payoffs from Michael Cohen](https://www.washingtonpost.com/news/the-fix/wp/2018/05/07/it-sure-sounds-like-other-women-may-have-gotten-payoffs-from-michael-cohen/?noredirect=on&utm_term=.160131173012) (2018). In [the Washington Post](https://www.washingtonpost.com).
+53. Russell, J.: ['He may be in a fragile state' - Frightened Rabbit appeal for safe return of Scott Hutchison](https://www.glasgowlive.co.uk/news/glasgow-news/he-fragile-state-frightened-rabbit-14634726) (2018). In [Glasgow Live](https://www.glasgowlive.co.uk).
+54. Hughes, S.: [How baby wipes became a moral conundrum](https://www.the-pool.com/news-views/opinion/2018/19/Sali-Hughes-on-banning-baby-wipes) (2018). In [the Pool](https://www.the-pool.com).
+55. Gladwell, H.: [An open letter to anyone currently struggling with their mental health](http://metro.co.uk/2018/01/08/an-open-letter-to-anyone-currently-struggling-with-their-mental-health-7213691/) (2018). In [Metro](http://metro.co.uk).
+56. Wilbourn, C.: [Sustainable On-Call](https://codywilbourn.com/2018/03/22/sustainable-on-call/) (2018).
+57. Cheng, R.: [Microsoft Kinect Episode IV: A New Hope](https://hackaday.com/2018/05/10/microsoft-kinect-episode-iv-a-new-hope/) (2018). In [Hackaday](https://hackaday.com).
+58. Dufresne, S.: [Google’s Duplex AI has conversation indistinguishable from hunan’s](https://hackaday.com/2018/05/10/googles-duplex-ai-has-conversation-indistinguishable-from-humans/) (2018). In [Hackaday](https://hackaday.com).
+59. _Various_: [Cooperative eye hypothesis](https://en.wikipedia.org/wiki/Cooperative_eye_hypothesis). In [Wikipedia](https://en.wikipedia.org/).
+60. Matsakis, L.: [Did YouTube phenomenon Poppy steal her style from another star?](https://www.wired.com/story/poppy-mars-argo-copyright/) (2018). In [Wired](https://www.wired.com).
+61. Younge, G.: [From Windrush to Grenfell, the powerful only see tragedy when it suits them](https://www.theguardian.com/commentisfree/2018/may/11/windrush-grenfell-suffering) (2018). In [the Guardian](https://www.theguardian.com/uk).
+62. Beaumont-Thomas, B.: [Police confirm death of Frightened Rabbit singer Scott Hutchison](https://www.theguardian.com/uk-news/2018/may/11/body-found-in-search-for-frightened-rabbit-singer-scott-hutchison) (2018). In [the Guardian](https://www.theguardian.com/uk).
+63. Devlin, K.: [Frightened Rabbit's Scott Hutchison: a songwriter who found humanity in our flaws](https://www.theguardian.com/music/2018/may/11/frightened-rabbit-scott-hutchison-songwriter-humanity) (2018). In [the Guardian](https://www.theguardian.com/uk).
 
 ## Books
 
 * Adobe Systems Incorporated: [PostScript Language Reference, Second Edition](https://www.adobe.com/content/dam/acom/en/devnet/actionscript/articles/psrefman.pdf) (1990). _Includes Display PostScript extensions removed in the third edition_.
 * Adobe Systems Incorporated: [PostScript Language: Tutorial and Cookbook](https://www-cdf.fnal.gov/offline/PostScript/BLUEBOOK.PDF) (1985). _The PostScript "blue book"._
+
+## Hardware
+
+* [Satechi Aluminum Type-C Multi-Port Adapter 4K with Ethernet V2](https://satechi.net/collections/usb-type-c/products/type-c-multi-port-adapter-with-ethernet-v2).
