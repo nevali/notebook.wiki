@@ -4,7 +4,8 @@ Note that the  vast majority of these links require a BBC developer certificate 
 
 * [EJBCA](https://ejbca.live.tools.bbc.co.uk:8443/ejbca/adminweb/)
 * [SMP Dashboard](https://mediaplayout-monitoring.tools.bbc.co.uk/dashboard/db/home)
-* [SMP Playground](http://www.test.bbc.co.uk/smp/playground)
+* [SMP Cookbook](http://cookbook.tools.bbc.co.uk/)
+* [SMP Playground](http://www.test.bbc.co.uk/smp/playground) (deprecated)
 * [SMP HTML5 opt-in](http://www.test.bbc.co.uk/smp/html5)
 * [AWS Usage Summary](https://ice.cloud.bbc.co.uk/dashboard/summary)
 
