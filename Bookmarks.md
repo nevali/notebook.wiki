@@ -25,6 +25,7 @@
 * [Rocket](https://matthewpalmer.net/rocket/) — Slack-style Emoji in other Mac apps.
 * [Vanilla](http://vanilla.wolves.fm/r/SkwhrwNRz) — Move macOS menu bar icons into a collapsible section; from the same author as Rocket.
 * [Astronomer’s managed Airflow platform](https://www.astronomer.io/airflow/) — A managed version of [Apache Airflow](https://airflow.apache.org).
+* [cuid](https://github.com/ericelliott/cuid) — like a UUID, but different.
 
 ## Papers & articles
 
