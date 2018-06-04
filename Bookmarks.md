@@ -126,6 +126,7 @@
 95. Flanagan, C.: [Mutually Nonconsensual Sex](https://www.theatlantic.com/politics/archive/2018/06/title-ix-is-too-easy-to-abuse/561650/) (2018). In [The Atlantic](https://www.theatlantic.com/).
 96. Bass, D., Newcomer, E.: [Microsoft Is Said to Have Agreed to Acquire Coding Site GitHub](https://www.bloomberg.com/news/articles/2018-06-03/microsoft-is-said-to-have-agreed-to-acquire-coding-site-github) (2018). In [Bloomberg](https://www.bloomberg.com/).
 97. Belam, M.: [MPs and lawyers defend Lush against 'spycops' backlash](https://www.theguardian.com/uk-news/2018/jun/04/mps-lawyers-defend-lush-spycops-campaign-backlash) (2018). In [the Guardian](https://www.theguardian.com/uk/).
+98. [How debt kills — Jerome Rogers: 1995-2016](http://www.bbc.co.uk/news/resources/idt-sh/How_debt_kills) (2018). In [BBC Three](https://www.bbc.co.uk/bbcthree).
 
 ## Books
 
