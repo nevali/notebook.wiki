@@ -124,6 +124,7 @@
 93. Kilgore, E. : [Seniors Are More Conservative Because the Poor Don’t Survive to Become Seniors](http://nymag.com/daily/intelligencer/2018/05/poor-people-often-dont-survive-to-become-seniors-who-vote.html) (2018). In [New York Magazine](http://nymag.com/).
 94. Rutherford, A.: [State papers: DUP MP William McCrea wanted air strikes launched on the Republic in the 1980s](https://www.belfasttelegraph.co.uk/news/northern-ireland/state-papers-dup-mp-william-mccrea-wanted-air-strikes-launched-on-the-republic-in-the-1980s-30867020.html) (2014). In [the Belfast Telegraph](https://www.belfasttelegraph.co.uk).
 95. Flanagan, C.: [Mutually Nonconsensual Sex](https://www.theatlantic.com/politics/archive/2018/06/title-ix-is-too-easy-to-abuse/561650/) (2018). In [The Atlantic](https://www.theatlantic.com/).
+96. Bass, D., Newcomer, E.: [Microsoft Is Said to Have Agreed to Acquire Coding Site GitHub](https://www.bloomberg.com/news/articles/2018-06-03/microsoft-is-said-to-have-agreed-to-acquire-coding-site-github) (2018). In [Bloomberg](https://www.bloomberg.com/).
 
 ## Books
 
