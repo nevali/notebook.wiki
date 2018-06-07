@@ -35,4 +35,4 @@ Note that the  vast majority of these links require a BBC developer certificate 
 * [Secret Key Material Handling](https://confluence.dev.bbc.co.uk/display/FMDA/Secret+Key+Material+Handling)
 * [Accessing SOPS data store](https://confluence.dev.bbc.co.uk/display/BRedButton/Process+-+Accessing+SOPS+data+store)
 * [Locksmith threat  model](https://confluence.dev.bbc.co.uk/display/MyBBC/Locksmith+Threat+Model)
-
+* [Digital Ecosystem: Automation](https://confluence.dev.bbc.co.uk/display/DIGECO/Automation)
