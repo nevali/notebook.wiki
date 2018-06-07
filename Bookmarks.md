@@ -25,6 +25,7 @@
 * [Rocket](https://matthewpalmer.net/rocket/) — Slack-style Emoji in other Mac apps.
 * [Vanilla](http://vanilla.wolves.fm/r/SkwhrwNRz) — Move macOS menu bar icons into a collapsible section; from the same author as Rocket.
 * [Astronomer’s managed Airflow platform](https://www.astronomer.io/airflow/) — A managed version of [Apache Airflow](https://airflow.apache.org).
+* [cuid](https://github.com/ericelliott/cuid) — like a UUID, but different.
 
 ## Papers & articles
 
@@ -41,7 +42,7 @@
 11. [Green finance for dirty ships](https://www.economist.com/news/finance-and-economics/21718519-new-ways-foot-hefty-bill-making-old-ships-less-polluting-green-finance) (2017). In [The Economist](https://www.economist.com).
 12. Norton, Q.: [Anonymous 101: Introduction to the Lulz](https://www.wired.com/2011/11/anonymous-101/) (2011). In [Wired](https://www.wired.com/)
 13. Ford, P.: [Bitcoin is Ridiculous. Blockchain is Dangerous](https://www.bloomberg.com/news/features/2018-03-09/bitcoin-is-ridiculous-blockchain-is-dangerous-paul-ford) (2018). In [Bloomberg Businessweek](https://www.bloomberg.com/businessweek).
-14. Denicola, D.: [Auto-deploying built products to gh-pages with Travis](https://gist.github.com/domenic/ec8b0fc8ab45f39403dd) (2015). ([travis add-encrypted-file] will do this for you nowadays, but it's useful to understand what it does).
+14. Denicola, D.: [Auto-deploying built products to gh-pages with Travis](https://gist.github.com/domenic/ec8b0fc8ab45f39403dd) (2015). (`travis add-encrypted-file` will do this for you nowadays, but it's useful to understand what it does).
 15. Hertzfeld, A.: [Busy Being Born](https://www.folklore.org/StoryView.py?project=Macintosh&story=Busy_Being_Born.txt&sortOrder=S&showcomments=1) (_undated_). In [Folklore](https://www.folklore.org/).
 16. [The Dynabook of Alan Kay](http://history-computer.com/ModernComputer/Personal/Dynabook.html) (_undated_). In [History of Computers](http://history-computer.com/index.html).
 17. Bauer, G.: [Awesome Markdown Editors & (Pre)viewers](https://github.com/mundimark/awesome-markdown-editors) (2016).
@@ -125,6 +126,8 @@
 94. Rutherford, A.: [State papers: DUP MP William McCrea wanted air strikes launched on the Republic in the 1980s](https://www.belfasttelegraph.co.uk/news/northern-ireland/state-papers-dup-mp-william-mccrea-wanted-air-strikes-launched-on-the-republic-in-the-1980s-30867020.html) (2014). In [the Belfast Telegraph](https://www.belfasttelegraph.co.uk).
 95. Flanagan, C.: [Mutually Nonconsensual Sex](https://www.theatlantic.com/politics/archive/2018/06/title-ix-is-too-easy-to-abuse/561650/) (2018). In [The Atlantic](https://www.theatlantic.com/).
 96. Bass, D., Newcomer, E.: [Microsoft Is Said to Have Agreed to Acquire Coding Site GitHub](https://www.bloomberg.com/news/articles/2018-06-03/microsoft-is-said-to-have-agreed-to-acquire-coding-site-github) (2018). In [Bloomberg](https://www.bloomberg.com/).
+97. Belam, M.: [MPs and lawyers defend Lush against 'spycops' backlash](https://www.theguardian.com/uk-news/2018/jun/04/mps-lawyers-defend-lush-spycops-campaign-backlash) (2018). In [the Guardian](https://www.theguardian.com/uk/).
+98. [How debt kills — Jerome Rogers: 1995-2016](http://www.bbc.co.uk/news/resources/idt-sh/How_debt_kills) (2018). In [BBC Three](https://www.bbc.co.uk/bbcthree).
 
 ## Books
 
