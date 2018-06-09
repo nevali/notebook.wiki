@@ -26,6 +26,16 @@
 * [Vanilla](http://vanilla.wolves.fm/r/SkwhrwNRz) — Move macOS menu bar icons into a collapsible section; from the same author as Rocket.
 * [Astronomer’s managed Airflow platform](https://www.astronomer.io/airflow/) — A managed version of [Apache Airflow](https://airflow.apache.org).
 * [cuid](https://github.com/ericelliott/cuid) — like a UUID, but different.
+* [Apache Tafodion](http://trafodion.apache.org/) — SQL on Hadoop
+* [ClassicKit](https://github.com/Baddaboo/ClassicKit) — A collection of classic-style UI components for UIKit, influenced by Windows 95
+* [Highland 2](https://quoteunquoteapps.com/highland-2/) — looks like a solid upgrade
+* [PostgreSQL cube module](https://www.postgresql.org/docs/9.3/static/cube.html) — multidimensional vector-space queries
+* [Dataiku](https://www.dataiku.com/dss/technology/)
+* [GCP stencils for OmniGraffle](https://www.graffletopia.com/stencils/1663)
+* [SoftHSM v2](https://github.com/opendnssec/SoftHSMv2) — PKCS#11 soft-token
+* [Monkeysphere](http://web.monkeysphere.info/doc/) — extending the OpenPGP WoT
+* [Convert LDAP schemas to LDIF](https://gist.github.com/markllama/8816768)
+* [ZFS root on Debian](https://github.com/zfsonlinux/zfs/wiki/Debian-Stretch-Root-on-ZFS)
 
 ## Papers & articles
 
