@@ -154,6 +154,14 @@
 112. O’Brien, L.: [Trump's Loudest Anti-Muslim Twitter Troll Is A Shady Vegan Married To An (Ousted) WWE Exec](https://www.huffingtonpost.co.uk/entry/anti-muslim-twitter-troll-amy-mek-mekelburg_us_5b0d9e40e4b0802d69cf0264) (2018). In [Huffington Post](https://www.huffingtonpost.co.uk).
 113. Johnston, J.: [EXCL Tory grassroots group Activate confirms it has shut down less than two months after launch](https://www.politicshome.com/news/uk/politics/news/95713/excl-tory-grassroots-group-activate-confirms-it-has-shut-down-less-two) (2018). In [PoliticsHome](https://www.politicshome.com/).
 114. Di Stefano, M.: [Revealed: Britain's biggest Local TV company has "gamed" the BBC for hundreds of thousands of pounds of licence fee payers' money](https://www.buzzfeed.com/markdistefano/revealed-how-britains-biggest-local-tv-company-has-gamed) (2018). In [BuzzFeed News](https://www.buzzfeed.com/).
+115. Kelion, L.: [Ship hack 'risks chaos in English Channel'](https://www.bbc.co.uk/news/technology-44397872) (2018). In [BBC News](https://www.bbc.co.uk/).
+116. Gordon, T.: [Mystery £235,000 Rolls-Royce Tory donor revealed as Boyd Tunnock](http://www.heraldscotland.com/news/16278322.Storm_in_a_teacake__Mystery_Rolls-Royce_Tory_donor_revealed_as_Tunnock_s_tycoon/) (2018). In [the Herald](https://www.heraldscotland.com/).
+117. Greenwald, G.: [Animal Rights Activists Face Multiple Felony Charges, Brought by Prosecutors With Ties to Smithfield Foods](https://theintercept.com/2018/06/07/animal-rights-activists-face-multiple-felony-charges-brought-by-prosecutors-with-ties-to-smithfield-foods/) (2018). In [the Intercept](https://theintercept.com/).
+118. Boniface, S.: [Fallout: the veterans who dropped a nuclear bomb on the Ministry of Defence](https://www.mirror.co.uk/news/politics/fallout-veterans-who-dropped-nuclear-12667885) (2018).  In [the Mirror](https://www.mirror.co.uk).
+119. Snow, S.: [What makes a great leader, explained in eight counterintuitive charts](https://work.qz.com/1297375/what-makes-a-great-leader-explained-in-eight-counterintuitive-charts/)  (2018). In [Quartz Work](https://work.qz.com/).
+120. Hernandez, S.: [Thousands Of People In Florida Were Approved To Carry Concealed Guns Without Being Fully Checked](https://www.buzzfeed.com/salvadorhernandez/florida-stopped-doing-national-background-checks-for-gun) (2018). In [BuzzFeed News](https://www.buzzfeed.com/).
+121. Staples, L.: [Academics think they've figured out why people voted for Trump and Brexit](https://www.indy100.com/article/trump-brexit-vote-study-science-race-nationalism-8326876) (2018). In [Indy100](https://www.indy100.com/).
+122. [Brexit trade proposals will not be published until after EU summit](https://www.bbc.co.uk/news/uk-44420045) (2018). In [BBC News](https://www.bbc.co.uk/). 
 
 ## Books
 
