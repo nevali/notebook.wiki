@@ -162,6 +162,22 @@
 120. Hernandez, S.: [Thousands Of People In Florida Were Approved To Carry Concealed Guns Without Being Fully Checked](https://www.buzzfeed.com/salvadorhernandez/florida-stopped-doing-national-background-checks-for-gun) (2018). In [BuzzFeed News](https://www.buzzfeed.com/).
 121. Staples, L.: [Academics think they've figured out why people voted for Trump and Brexit](https://www.indy100.com/article/trump-brexit-vote-study-science-race-nationalism-8326876) (2018). In [Indy100](https://www.indy100.com/).
 122. [Brexit trade proposals will not be published until after EU summit](https://www.bbc.co.uk/news/uk-44420045) (2018). In [BBC News](https://www.bbc.co.uk/). 
+123. Doctorow, C.: [The EU's Copyright Proposal is Extremely Bad News for Everyone, Even (Especially!) Wikipedia](https://www.eff.org/deeplinks/2018/06/eus-copyright-proposal-extremely-bad-news-everyone-even-especially-wikipedia) (2018).  In [Electronic Freedom Foundation](https://www.eff.org/).
+124. King, M.: [Mr. Rogers Had a Simple Set of Rules for Talking to Children](https://www.theatlantic.com/family/archive/2018/06/mr-rogers-neighborhood-talking-to-kids/562352/) (2018). In [the Atlantic](https://www.theatlantic.com/).
+125. Boyle Johnston, A. E.: [Ray Bradbury: Fahrenheit 451 Misinterpreted](http://www.laweekly.com/news/ray-bradbury-fahrenheit-451-misinterpreted-2149125) (2007). In [L. A. Weekly](http://www.laweekly.com/).
+126. Garrahan, M: [Broadcasters agree £125m Freeview deal to combat Netflix threat](https://www.ft.com/content/7ed3ffc8-6cc0-11e8-92d3-6c13e5c92914) (2018). In  [the Financial Times](https://www.ft.com/).
+127. Bloom, D.: [Conservative Party deliberately uses 'dangerous' hatred of Muslims to win elections says top Tory Baroness Warsi](https://www.mirror.co.uk/news/politics/conservative-party-deliberately-uses-dangerous-12681398) (2018). In [the Mirror](https://www.mirror.co.uk/).
+128. Townsend, M. and Borger, J.: [Revealed: Trump team hired spy firm for ‘dirty ops’ on Iran arms deal](https://www.theguardian.com/uk-news/2018/may/05/trump-team-hired-spy-firm-dirty-ops-iran-nuclear-deal) (2018). In [the Guardian](https://www.theguardian.com/uk).
+129. Greig, F. [Why saying ‘happy birthday’ on Facebook could put you and your friends at risk of being hacked](https://inews.co.uk/news/technology/happy-birthday-facebook-hacking-risk/) (2018). In [the i](https://inews.co.uk). _I don't know whether this is terrible reporting or terrible advice, but either way: congratulations on reporting real fraud risks so nonsensically as to be laughable._
+130. Oakeshott, I.: [A classic Russian fishing expedition lands back channel to White House](https://www.thetimes.co.uk/article/a-classic-russian-fishing-expedition-lands-back-channel-to-white-house-zmg80swqg) (2018). In [the Times](https://www.thetimes.co.uk/).
+131. Lomas, N.: [Accenture wants to beat unfair AI with a professional toolkit](https://techcrunch.com/2018/06/09/accenture-wants-to-beat-unfair-ai-with-a-professional-toolkit/) (2018). In [TechCrunch](https://techcrunch.com/).
+132. Blum, B.: [The Lifespan of a Lie](https://medium.com/s/trustissues/the-lifespan-of-a-lie-d869212b1f62) (2018). In [Medium](https://medium.com/). _“The most famous psychology study of all time was a sham. Why can’t we escape the Stanford Prison Experiment?”_
+133. Neilan, C.: [Justice minister resigns over Brexit](http://www.cityam.com/287406/justice-minister-resigns-over-brexit) (2018). In [CityAM](http://www.cityam.com/).
+134. [Jack Renshaw admits planning to murder MP Rosie Cooper](https://www.bbc.co.uk/news/uk-44452529) (2018). In [BBC News](https://www.bbc.co.uk/news).
+135. [DUP 'fines politicians for media interviews](https://www.bbc.co.uk/news/uk-northern-ireland-44452600) (2018). In [BBC News](https://www.bbc.co.uk/news).
+136. Webber, E., Morris, R., and Webster, L.: [Government avoids defeat on EU bill](https://www.bbc.co.uk/news/live/uk-politics-parliaments-44440809) (2018). In [BBC News](https://www.bbc.co.uk/news).
+137. [The Discovery of a Map Made by a Native American is Reshaping What We Think About the Lewis & Clark Expedition](https://www.alternet.org/discovery-map-made-native-american-reshaping-what-we-think-about-lewis-clark-expedition) (2018). In [Alternet](https://www.alternet.org/).
+138. [Bottle feeding is a woman's right, midwives told](https://www.bbc.co.uk/news/health-44436686) (2018). In [BBC News](https://www.bbc.co.uk/news).
 
 ## Books
 
