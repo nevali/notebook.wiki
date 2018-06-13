@@ -83,7 +83,7 @@
 41. Heaton, J.: [Getting PAM to authenticate against MySQL](https://support.asperasoft.com/hc/en-us/articles/216127348-Getting-PAM-to-authenticate-against-MySQL) (2016). In [Aspera Support](https://support.asperasoft.com/hc/en-us).
 42. Patil, R.: [Manually generate a password for /etc/shadow](https://unix.stackexchange.com/a/81248) (2013). In [Unix & Linux StackExchange](https://unix.stackexchange.com).
 43. Shotts Jr., W. E.: [tput](http://linuxcommand.org/lc3_adv_tput.php). In [LinuxCommand.org](http://linuxcommand.org/index.php). 
-44. http://ptspts.blogspot.co.uk/2010/06/how-to-use-ssh-agent-programmatically.html (2010). In [pts.blog](http://ptspts.blogspot.co.uk/).
+44. Szabó, P.: [How to use the ssh-agent programmatically for RSA signing](http://ptspts.blogspot.co.uk/2010/06/how-to-use-ssh-agent-programmatically.html) (2010). In [pts.blog](http://ptspts.blogspot.co.uk/).
 45. Ruten, J: [Entering raw mode](https://viewsourcecode.org/snaptoken/kilo/02.enteringRawMode.html) (2017). In [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/).
 46. Monti, E: [Setting a file descriptor to blocking or non-blocking](http://code.activestate.com/recipes/577384-setting-a-file-descriptor-to-blocking-or-non-block/) (2010). In [ActiveState Code: Recipes](http://code.activestate.com/recipes/).
 47. Whaley, M: [Mom of Native American boys questioned by police during CSU tour says incident breaks her heart](https://www.denverpost.com/2018/05/03/colorado-state-university-native-americans-mom/) (2018). In [the Denver Post](https://www.denverpost.com).
