@@ -1,0 +1,146 @@
+## Name
+
+`job` — Submit and manage background processing tasks
+
+## Synopsis
+
+```
+    job create [CREATE-OPTIONS] [VAR=VALUE...] [--] COMMAND [ARGUMENTS ...]
+    job create [CREATE-OPTIONS] [VAR=VALUE...] -f SCRIPT [ARGUMENTS ...]
+    job ls [LIST-OPTIONS] [PATTERN]
+    job rm [REMOVE-OPTIONS] PATTERN
+    job group create [GROUP-CREATE-OPTIONS] [VAR=VALUE...]
+    job group ls [LIST-OPTIONS] [PATTERN]
+    job group rm [REMOVE-OPTIONS] PATTERN
+    job status [STATUS-OPTIONS] [TASK-OR-GROUP]
+    job agent AGENT-OPTIONS
+    job server [-]
+```
+
+## Description
+
+The `job` utility allows a user to submit tasks for background processing, list previously-submitted tasks, query their status, and remove them when no longer needed. By default tasks run as the current user on the host the `job` command is invoked on, however tasks can be submitted and managed on remote hosts via `ssh`(1), provided the `job` utility is installed on the remote host, similar to the operation of the `rsync` utility.
+
+## Scope
+
+`job` is a relatively low-level utility intended for general-purpose background processing with minimal overheads, capable of running on the smallest of modern devices and machine types. It does not _on its own_ have capabilities to schedule jobs across clusters of nodes, configure repeating jobs, integrate with cloud services or hosting providers, nor provide a web-based interactive management interface. That said, it ought, without modification, to be suitable for use as an integral component of a larger system which does provide these kinds of facilities.
+
+`job` is primarily concerned with the case of a single-user (who may or may not be an administrator) on a single host, with remote orchestration a relatively minor extension.
+
+`job` does, however, deal with inter-dependencies and external constraints: tasks can be created ad-hoc, or part of a related group which has a shared configuration, common conditions (such as a concurrency limitation), and defined tear-down procedures for both successful and unsuccessful runs. Task groups, which are [directed acyclic graphs], can be defined in a single file and launched with one command, or alternatively be launched in a suspended state to be modified on-the-fly and triggered later.
+
+The task processing agent which orchestrates and monitors tasks on an ongoing basis is designed to be as lightweight and unobtrusive as possible, ensuring more resources are dedicated to task processing. Similarly, it does not generally require administrative privileges to run, except when executing tasks which do (or at all, if the task can be executed via `sudo`(8) configured with an appropriate `NOPASSWD` option). 
+
+## Usage
+
+### Creating a task
+
+```
+    job create [CREATE-OPTIONS] [VAR=VALUE...] [--] COMMAND [ARGUMENTS ...]
+    job create [CREATE-OPTIONS] [VAR=VALUE...] -f SCRIPT [ARGUMENTS ...]
+```
+
+The first form of the command creates an ad-hoc task using the command and arguments specified. Subject to any options specifying starting conditions or other constraints which may apply, the task may be launched by the processing agent immediately.
+
+## Operation
+
+### Local operation
+
+When a `job` command is invoked and is not targeting a remote host, the utility first checks to see if the task processing agent, described further below, is running for the current user. If it's not, it's launched in the background, and the `job` utility waits for confirmation that it has started and a connection can be established to it.
+
+Connections are via a local (Unix domain) socket which resides in a user's home directory, although may be forwarded from a remote host via SSH (see the _Remote hosts_ section below).
+
+### Task processing agent
+
+The task processing agent is a background process which periodically scans the queue of waiting tasks, launches any whose starting conditions have been satisfied but have not been started, monitors running tasks for changes of state, and waits for commands from the `job` utility.
+
+### Task runner
+
+The task runner is invoked by the task processing agent when it is time to begin processing—i.e., when its starting conditions have been satisfied. The task runner reads the job details from the queue and spawns the processes required to execute it, monitoring and recording its status until its completion or termination.
+
+### Remote hosts
+
+When interacting with a remote host, the `job` utility attempts to invoke the following command to establish a connection:—
+
+```
+$ ssh [USERNAME@]HOSTNAME job server -
+```
+
+Any prompts from `ssh`, such as to add an entry to `known_hosts` or for authentication, will be presented as normal.
+
+If successfully invoked, the `job` utility on the remote host will launch the background agent process described above if it is not already running, and then forward commands and responses between it and the `job` utility on the local host via the SSH connection.
+
+## Files
+
+The `job` utility maintains state by storing data in a `~/.job` directory (i.e., a directory named `.job` relative to the user's home directory, as specified by the `$HOME` environment variable). If this directory is deleted, all job processing state will be lost.
+
+The task processing agent also creates its control socket within the `~/.job` directory.
+
+Temporary files, including the working directories for tasks and common storage areas for task groups, are created within one of the locations specified below, listed in order of preference:—
+
+1. Any locations explicitly specified as part of a task or task group
+2. The location specified by the `$JOB_CACHEDIR` environment variable
+2. On Darwin systems (macOS, et al), the location returned by `$(getconf DARWIN_USER_CACHE_DIR)`, typically a path within `/var/folders`.
+3. The location specified by the `$TMPDIR` environment variable as part of a task or task group itself
+4. The location specified by the `$TMPDIR` variable in the task processing agent's own environment
+4. `/var/tmp`, if it is present and new directories can be created within it
+5. `/tmp`
+
+`job` is safe to use in scenarios where home directories or cache directories are shared between multiple users or hosts (such as via Ceph or NFS).
+
+## Environment variables
+
+The following environment variables are used by the `job` utility:—
+
+`HOME`
+    The path to the current user's home directory. A `.job` directory is created within this path if it does not already exist.
+
+The task runner always initialises a new environment for the task processes it spawns, and will never copy values from its own environment to the child. The following environment variables are set by the task runner and inherited by task processes:—
+
+`JOB_TASK_ID`
+
+`JOB_TASK_NAME`
+
+`JOB_TASK_START`
+
+`JOB_GROUP_ID`
+
+`JOB_GROUP_NAME`
+
+`JOB_CACHEDIR`
+
+In addition to these, any environment variables specified by the task group (if the task is part of a group) will be set, and any environment variables specified by the task itself. By default, when creating an ad-hoc task, any environment variables not beginning with the prefix `JOB_` are stored as part of the job details and copied into the environment by the task runner. This behaviour can be inhibited with the `-E` option to `task create`, meaning the task is created with an empty environment, plus any variables which are explicitly specified.
+
+Finally, the following variables are set by the task runner to default values if they are not set by the job:—
+
+`HOME`
+
+`LOGNAME`
+
+`SHELL`
+
+`PATH`
+
+## Security considerations
+
+`job` operates at all times as the user who invokes it; it includes no components which must be executed with elevated privileges and is not configured by default to do so. Whilst it does include a server component, access is via a socket which by default is maintained in a location which is restricted to the (invoking) owning user, subject to filesystem capabilities.
+
+Access from remote hosts rests similarly on the _pre-existing_ ability of users on those hosts to be able to establish an authenticated connection and invoke the `job server` command.
+
+## See also
+
+* `ssh`
+* `rsync`
+* `sudo`
+* `getconf`
+
+## Prior art
+
+* [Apache Airflow](https://airflow.apache.org/) (released 2015)
+* [POSIX Batch Environment Services](https://pubs.opengroup.org/onlinepubs/9699919799/xrat/V4_xcu_chap03.html) (introduced 1987, deprecated in 2018)
+* [POSIX `batch` utility](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/batch.html) (introduced 1987)
+* [NASA NQS](http://gnqs.sourceforge.net/docs/starter_pack/introducing/index.html) (released 1986)
+* [IBM JCL](https://www.ibm.com/support/knowledgecenter/zosbasics/com.ibm.zos.zjcl/zjclt_exercise_crtNsubmitjob.htms) (introduced late 1960s)
+
+
+[directed acyclic graphs]: https://en.wikipedia.org/wiki/Directed_acyclic_graph
