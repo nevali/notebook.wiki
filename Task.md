@@ -14,6 +14,7 @@
     task group rm [REMOVE-OPTIONS] PATTERN
     task status [STATUS-OPTIONS] [TASK-OR-GROUP]
     task agent AGENT-OPTIONS
+    task runner RUN-OPTIONS
     task server [-]
 ```
 
@@ -54,9 +55,11 @@ Connections are via a local (Unix domain) socket which resides in a user's home 
 
 The task processing agent is a background process which periodically scans the queue of waiting tasks, launches any whose starting conditions have been satisfied but have not been started, monitors running tasks for changes of state, and waits for commands from the `task` utility.
 
+At most one task processing agent runs per user who has tasks queued. The agent terminates itself automatically after a period of inactivity (i.e., no tasks in the queue, and no commands received from the `task` utility).
+
 ### Task runner
 
-The task runner is invoked by the task processing agent when it is time to begin processing—i.e., when its starting conditions have been satisfied. The task runner reads the task details from the queue and spawns the processes required to execute it, monitoring and recording its status until its completion or termination.
+The task runner is invoked by the task processing agent when it is time to begin processing an individual task—i.e., when its starting conditions have been satisfied. The task runner reads the task details from the queue and spawns the processes required to execute it, monitoring and recording its status until its completion or termination.
 
 ### Remote hosts
 
@@ -121,6 +124,76 @@ Finally, the following variables are set by the task runner to default values if
 
 `PATH`
 
+## Output and diagnostics
+
+The normal outputs of `task create`, `task ls`, `task group create`, `task group ls`, and `task status` are written the standard output stream.
+
+Warning (non-fatal) and error (fatal) messages are written to the standard error stream and in the following format:—
+
+```
+%TASK-W-<CODE>: Warning message describing a condition which has occurred and to which
+    the user should be alerted.
+
+    This may be continued over multiple indented lines.
+```
+
+```
+%TASK-E-<CODE>: Error message describing the fatal condition which has occurred
+    This may also be continued over multiple indented lines.
+
+    Once an error condition occurs, the task utility will terminate after writing
+    the diagnostic message.
+```
+
+`<CODE>` represents a short alpha-numeric mnemonic identifying the warning or error condition which has occurred to aid in cross-referencing and diagnosis.
+
+## Exit status
+
+The following exit values are returned:
+
+0
+   Successful completion (of the command, not necessarily the task that operations were being performed on).
+
+10
+   Unable to start the task processing agent
+
+11
+   Unable to connect to the running task processing agent
+
+12
+   Failed to read from or write to the `~/.task` directory
+
+13
+   Failed to read from or write to the cache directory
+
+14
+   The requested sub-command wasn't understood (e.g., `task crete ...`)
+
+15
+   The script file could not be accessed
+
+16
+   The script file could not be parsed
+
+17
+   No matches for the pattern specified
+
+18
+   The task ID specified doesn't exist
+
+19
+   The group ID specified doesn't exist
+
+20
+   SSH could not be started
+
+21
+   SSH, or the remote task server, returned a failure response
+
+22
+   The task processing agent was unable to perform the requested operation
+
+
 ## Security considerations
 
 `task` operates at all times as the user who invokes it; it includes no components which must be executed with elevated privileges and is not configured by default to do so. Whilst it does include a server component, access is via a socket which by default is maintained in a location which is restricted to the (invoking) owning user, subject to filesystem capabilities.
@@ -133,6 +206,7 @@ Access from remote hosts rests similarly on the _pre-existing_ ability of users 
 * `rsync`
 * `sudo`
 * `getconf`
+* `uux`
 
 ## Prior art
 
@@ -140,6 +214,7 @@ Access from remote hosts rests similarly on the _pre-existing_ ability of users 
 * [POSIX Batch Environment Services](https://pubs.opengroup.org/onlinepubs/9699919799/xrat/V4_xcu_chap03.html) (introduced 1987, deprecated in 2018)
 * [POSIX `batch` utility](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/batch.html) (introduced 1987)
 * [NASA NQS](http://gnqs.sourceforge.net/docs/starter_pack/introducing/index.html) (released 1986)
+* [UUCP](wikipedia.org/wiki/UUCP) (1979; Wikipedia description)
 * [IBM JCL](https://www.ibm.com/support/knowledgecenter/zosbasics/com.ibm.zos.zjcl/zjclt_exercise_crtNsubmittask.htms) (introduced late 1960s)
 
 
