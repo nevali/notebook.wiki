@@ -29,7 +29,7 @@ All interactions with a Workspace are accomplished via a cross-platform but macO
 
 On the filesystem, Workspaces are directories, and so "Packages" in Apple's document architecture. Each Workspace Item is either a file, or a directory containing files, depending upon the type of item. Workspace Services takes care of naming and locating the files within a Workspace.
 
-Workspaces store both shared and per-user property-list-style metadata for both the Workspace itself and every item (including folders) within it, with per-user data overriding Workspace-shared data. These metadata include the visual presentation information, such as the dimensions and position of each item.
+Workspaces store both shared and per-user property-list-style metadata for both the Workspace itself and every item (including folders) within it, with per-user data overriding Workspace-shared data. These metadata include the visual presentation information, such as the dimensions and position of each item, and the overall Workspace colour scheme (which overrides the system accent colour and so can be used to visually distinguish different Workspace windows).
 
 Workspaces include a Stationery library, whose contents become templates. Stationery can be created by dragging it into the Stationery library (which always creates a copy). Dragging something out of the Stationery library also creates a copy (by definition).
 
