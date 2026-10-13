@@ -1,3 +1,1 @@
-These wiki pages are the source for my [notebook](https://neva.li/notebook/); I use [Travis](https://travis-ci.org/nevali/notebook) and some [vaguely interesting build scripts](https://github.com/nevali/notebook/tree/master) to publish their contents as part of my website on a regular basis.
-
-In other words, I use Github Wiki as a content management system for parts of my website. It works quite well.
+These wiki pages are the source for my [notebook](https://neva.li/notebook/); I used to use [Travis](https://travis-ci.org/nevali/notebook) and some [vaguely interesting build scripts](https://github.com/nevali/notebook/tree/master) to publish their contents as part of my website on a regular basis, but that's broken at the moment.
