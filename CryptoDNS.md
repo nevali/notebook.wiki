@@ -1,3 +1,5 @@
+See [[Wide Area Reachability Protocol]] (WARP)
+
 Originally at https://neva.li/post/2414852675
 
 I had an idea recently, on the back of something I came up with a while ago.
