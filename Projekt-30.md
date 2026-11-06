@@ -20,6 +20,26 @@ Meanwhile, [hwloc](https://www.open-mpi.org/projects/hwloc/) is a widely-used wa
 
 Finally, things like security/auth and file sharing are all a bit of a pain to set up on any open source cluster, with even the quick and dirty route having _some_ degree of overheads, whilst package management and updates are whole a barrel of laughs on their own.
 
+# Object model
+
+Rather than adopt a standard libc with procedural API along traditional lines, PROJEKT-30 explores the feasibility of implementing a general-purpose runtime library (equivalent to a libc or libSystem) with strong binary-compatibility guarantees, callable from a range of languages, *but* which represents the runtime environment and system services as a coherent, well-designed suite of objects with properties and methods.
+
+Leveraging [COM](https://en.wikipedia.org/wiki/Component_Object_Model) to enforce binary compatibility and enable intra-language OOP, the object model has been approached by considering the runtime environment (in other words, abstractions of process, user, and system state, available services, capabilities, device access, and so on) as a kind of _interactive knowledge graph_.
+
+For example, code executing in a process can obtain an _interface pointer_ for an object representing the current thread. In low-level terms, this is just a reference-counted pointer to a structure containing function pointers whose signatures are known in advance. In high-level terms, this is a node in a graph with properties and methods and relationships: the thread is part of a process, the process has an owning user and group; it's executing on a node, the node has a CPU, and perhaps a PCI bus with a switch a pair of GPUs, as well as a USB bus connected to a USB hub, into which a variety of devices could be connected; the node, which has a designated role, is part of a logical system, and the system is part of a constellation of systems which share resources. Another instance of the same code could find itself on a "single-node system" which is just a virtual machine on some hyperscaler's cloud compute.
+
+If we simply wanted to capture the state of all of these things, it would be a great deal of effort, but we could come up with some JSON or XML or RDF schema to do so.
+
+Instead, the goal is a set of class definitions which:—
+
+* Define the properties, as well as class and instance methods of the class
+* Specify the URI, OID, and UUIDs of the classes, or allow them to be reliably derived
+* Can be represented as COM IDL definitions — i.e. a set of APIs which can be accessed from everything from C to Rust to Node to Python
+* Can also be represented (where meaningful) as: LDAP schema, JSON, XML, and RDF - i.e. a set of serialisations
+* Build on existing schema/specifications where possible; for example, X.500 and LDAP provide a lot of widely-used class definitions for 'enterprise objects' including things like user accounts, groups, buildings, printers, organisations and departments, ePKI entities; lstopo defines a widely-used XML schema for an individual node's topology (again, a graph)
+
+A minimal COM runtime gets bundled up with a core set of language-neutral implementations for fundamental types (strings, UUIDs, dictionaries, lists, etc.) — this is essentially a set of _client_ code, which gets coupled with an implementation of the classes (the "_server_", although that doesn't mean 'in a separate process' or 'on a separate host' except when it's useful to do so) to form the standard userspace APIs for the platform. Whilst the underlying implementations for different functional areas would be vastly different to one another, a strong object model design would allow for every part of a computer system to be addressable, and so _tangible_, to both high- and low-level code to a broadly equivalent degree.
+
 # Some old notes
 
 * We create a model which defines every type of entity within our system: threads and processes, peripherals, networks, users, permissions, and so on, their properties, and their relationships, and to an extent their expected behaviours (although that’s really anticipating an implementation rather than part of the model per se and could be stripped out). Terminology here may not be what you expect, simply because we can’t (sensibly) use the same name for two different things within a single model.
